@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PadMouse</string>
+    <string name="service_label">PadMouse (gamepad pointer)</string>
+    <string name="service_description">Turns a connected gamepad (e.g. PS4 DualShock 4) into a mouse: the left stick moves an on-screen pointer and buttons tap, go back or scroll. PadMouse reads gamepad buttons and performs taps/swipes at the pointer position. It does not read or collect screen content.</string>
+</resources>
